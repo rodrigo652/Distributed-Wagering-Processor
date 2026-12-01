@@ -1,4 +1,4 @@
-# Technical Challenge — Distributed Wagering Processor
+Distributed Wagering Processor
 
 ## ⚡ Guia Rápido de Execução (Getting Started)
 
